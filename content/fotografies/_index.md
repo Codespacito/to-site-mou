@@ -1,5 +1,5 @@
 ---
-title: Η αυτοκτονία του Περικλή Γιαννόπουλου
+title: Φωτογραφίες
 date: 2026-12-14
 image: /images/remove-only-the-lightning(1).jpg
 ---
